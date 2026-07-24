@@ -1,0 +1,8 @@
+{"externalId":"E-1","type":"task.created","payload":{"taskId":"T-1"}}
+{"externalId":"E-2","type":"task.updated","payload":{"taskId":"T-1","status":"done"}}
+{"externalId":"E-2","type":"task.updated","payload":{"duplicate":true}}
+{"externalId":"E-3","type":"user.signup","payload":{"email":"alice@example.com"}}
+{"type":"missing.externalId","payload":{}}
+{"externalId":"E-5","payload":{"note":"missing type"}}
+this line is not valid JSON
+{"externalId":"E-6","type":"task.deleted","payload":{"taskId":"T-9"}}

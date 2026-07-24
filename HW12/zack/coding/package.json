@@ -1,0 +1,26 @@
+{
+  "name": "hw12-mongodb-mongoose",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HW12: JavaScript Backend Part 2 - MongoDB and Mongoose",
+  "scripts": {
+    "memdb": "node scripts/memdb.js",
+    "crud": "node 01-native-crud/crud.js",
+    "mongoose-demo": "node 02-mongoose-user/demo.js",
+    "task-api": "node 03-task-api/server.js",
+    "mini-project-api": "node 04-mini-project/server.js",
+    "reports-api": "node 05-reports/server.js",
+    "import": "node 06-batch-import/import.js",
+    "index-lab": "node 07-index-lab/lab.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "mongodb": "^6.10.0",
+    "mongoose": "^8.9.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.2"
+  }
+}

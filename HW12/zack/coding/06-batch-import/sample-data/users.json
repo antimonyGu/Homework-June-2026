@@ -1,0 +1,9 @@
+[
+  { "name": "Alice", "email": "alice@example.com", "role": "mentor" },
+  { "name": "Bob", "email": "BOB@Example.com" },
+  { "name": "Bob Duplicate", "email": "bob@example.com" },
+  { "name": "Carol", "email": "carol@example.com", "role": "student" },
+  { "name": "", "email": "empty-name@example.com" },
+  { "name": "No Email" },
+  { "name": "Bad Email", "email": "not-an-email" }
+]

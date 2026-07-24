@@ -1,0 +1,10 @@
+[
+  { "externalId": "T-1", "title": "Set up repo", "status": "done", "priority": "high", "dueDate": "2026-07-01" },
+  { "externalId": "T-2", "title": "Write schema", "status": "in_progress", "priority": "medium", "dueDate": "2026-07-20" },
+  { "externalId": "T-3", "title": "Build API", "status": "todo", "priority": "high", "dueDate": "2026-08-01" },
+  { "externalId": "T-3", "title": "Build API (duplicate)", "status": "todo", "priority": "high" },
+  { "externalId": "T-4", "title": "", "status": "todo" },
+  { "externalId": "T-5", "title": "Deploy", "status": "shipped" },
+  { "externalId": "T-6", "title": "Write tests", "status": "todo", "priority": "low", "dueDate": "not-a-date" },
+  { "title": "Task without externalId", "status": "todo" }
+]
