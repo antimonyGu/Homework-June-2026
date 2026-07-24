@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Layout — Grid</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: sans-serif;
+        color: #666;
+        font-size: 2rem;
+      }
+
+      .page {
+        display: grid;
+        min-height: 100vh;
+        padding: 10px;
+        grid-template-columns: 220px 1fr 220px;
+        grid-template-rows: 180px 1fr 100px;
+        grid-template-areas:
+          "header header header"
+          "nav    article aside"
+          "footer footer  footer";
+      }
+
+      .header {
+        grid-area: header;
+        background: #a1cc4b;
+        padding: 30px;
+      }
+
+      .nav {
+        grid-area: nav;
+        background: #f5f2e2;
+        padding: 30px;
+      }
+
+      .article {
+        grid-area: article;
+        background: #fff;
+        padding: 30px;
+      }
+
+      .aside {
+        grid-area: aside;
+        background: #f5f2e2;
+        padding: 30px;
+      }
+
+      .footer {
+        grid-area: footer;
+        background: #ffff56;
+        padding: 30px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="header">Header</header>
+      <nav class="nav">Nav</nav>
+      <main class="article">Article</main>
+      <aside class="aside">Aside</aside>
+      <footer class="footer">Footer</footer>
+    </div>
+  </body>
+</html>

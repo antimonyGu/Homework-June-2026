@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Name Card</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background-color: #f0f2f5;
+        font-family: sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .card {
+        background-color: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        padding: 20px 24px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .avatar {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        transition: transform 0.2s ease;
+      }
+
+      .avatar:hover {
+        transform: scale(1.1);
+      }
+
+      .info {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .name {
+        margin: 0;
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: #111;
+      }
+
+      .title {
+        margin: 4px 0 0;
+        color: #555;
+      }
+
+      .follow {
+        margin-left: auto;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        padding: 12px 28px;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease;
+      }
+
+      .follow:hover {
+        background-color: #0056b3;
+      }
+
+      @media screen and (max-width: 600px) {
+        .card {
+          flex-direction: column;
+          text-align: center;
+          padding: 30px;
+        }
+
+        .info {
+          align-items: center;
+        }
+
+        .follow {
+          margin-left: 0;
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="card">
+      <img class="avatar" src="https://i.pravatar.cc/80" alt="Jane Doe avatar" />
+      <div class="info">
+        <p class="name">Jane Doe</p>
+        <p class="title">Front-end Engineer</p>
+      </div>
+      <button class="follow">Follow</button>
+    </div>
+  </body>
+</html>
