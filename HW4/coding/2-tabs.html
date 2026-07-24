@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HW4 - Tabs</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 40px;
+      }
+
+      .tabs {
+        display: flex;
+        gap: 4px;
+      }
+
+      .tabs button {
+        border: none;
+        padding: 10px 20px;
+        font-size: 14px;
+        cursor: pointer;
+        background: #e0e0e0;
+        color: #333;
+      }
+
+      .tabs button:hover {
+        background: #d0d0d0;
+      }
+
+      /* The currently selected tab is highlighted. */
+      .tabs button.active {
+        background: #2196f3;
+        color: #fff;
+      }
+
+      .panel {
+        border: 1px solid #ddd;
+        border-top: 3px solid #2196f3;
+        padding: 16px 20px;
+        margin-top: 8px;
+      }
+
+      /* Hidden panels are removed from view; only the active one shows. */
+      .panel:not(.active) {
+        display: none;
+      }
+
+      .panel h2 {
+        margin-top: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="tabs">
+      <button class="active" data-tab="london">London</button>
+      <button data-tab="paris">Paris</button>
+      <button data-tab="tokyo">Tokyo</button>
+    </div>
+
+    <div class="panel active" data-panel="london">
+      <h2>London</h2>
+      <p>London is the capital city of England.</p>
+    </div>
+    <div class="panel" data-panel="paris">
+      <h2>Paris</h2>
+      <p>Paris is the capital of France.</p>
+    </div>
+    <div class="panel" data-panel="tokyo">
+      <h2>Tokyo</h2>
+      <p>Tokyo is the capital of Japan.</p>
+    </div>
+
+    <script>
+      // HW4 Coding Problem 2
+      // Tab switcher using EVENT DELEGATION: one listener on the parent .tabs,
+      // inspecting event.target to figure out which tab was clicked.
+      const tabs = document.querySelector(".tabs");
+      const buttons = document.querySelectorAll(".tabs button");
+      const panels = document.querySelectorAll(".panel");
+
+      tabs.addEventListener("click", (event) => {
+        const button = event.target.closest("button");
+        if (!button) return; // clicked the gap between buttons — ignore
+
+        const target = button.dataset.tab;
+
+        // Highlight only the clicked tab.
+        buttons.forEach((btn) => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        // Show only the matching panel.
+        panels.forEach((panel) => {
+          panel.classList.toggle("active", panel.dataset.panel === target);
+        });
+      });
+    </script>
+  </body>
+</html>
