@@ -1,0 +1,5 @@
+Hello from sample.txt!
+
+This file is read asynchronously by GET /read-file using fs/promises.
+If you delete this file, the route demonstrates how a rejected readFile
+promise travels through asyncHandler into the global error middleware.

@@ -1,0 +1,20 @@
+{
+  "name": "hw11-js-backend-part1",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HW11 coding tasks: Node CLI tools, native http server, Express apps",
+  "scripts": {
+    "validate-json": "node 1-json-validator/validate-json.js",
+    "file-summary": "node 2-file-summary/file-summary.js",
+    "native-server": "node 3-native-http/server.js",
+    "users-api": "node 4-express-users/server.js",
+    "middleware-lab": "node 5-middleware-lab/server.js",
+    "async-refactor": "node 6-async-refactor/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  }
+}
